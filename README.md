@@ -6,3 +6,4 @@ Bilgisayar mühendisliği derslerinde ve kendi çalışmalarımda yeni öğrendi
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | C++ sizeof operatörü | [cpp/sizeof.md](cpp/sizeof.md) |
